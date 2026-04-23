@@ -1,0 +1,8 @@
+# Programa de cálculo de combustível
+
+valor_litro = float(input("Digite o valor do litro: "))
+litros = float(input("Digite quantos litros foram abastecidos: "))
+
+total = valor_litro * litros
+
+print("Total a pagar: R$", total)
